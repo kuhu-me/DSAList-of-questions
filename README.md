@@ -10,7 +10,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 
 ## Arrays & Basics
 
-- [ ] 1. Two Sum
+- [x] 1. Two Sum
 - [ ] 2. Best Time to Buy and Sell Stock
 - [ ] 3. Maximum Subarray — Kadane
 - [ ] 4. Majority Element
