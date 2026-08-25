@@ -9,6 +9,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 # DSA Practice Checklist
 
 ## Arrays & Basics
+
 - [ ] 1. Two Sum
 - [ ] 2. Best Time to Buy and Sell Stock
 - [ ] 3. Maximum Subarray — Kadane
@@ -22,6 +23,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 11. Maximum Product Subarray
 
 ## Binary Search
+
 - [ ] 12. Binary Search
 - [ ] 13. Search Insert Position
 - [ ] 14. Find First and Last Position
@@ -49,6 +51,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 34. Job Sequencing Problem
 
 ## Recursion & Backtracking
+
 - [ ] 35. Pow(x, n)
 - [ ] 36. Fibonacci
 - [ ] 37. Reverse a Stack using Recursion
@@ -65,6 +68,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 48. Rat in a Maze
 
 ## Dynamic Programming — 1D
+
 - [ ] 49. Fibonacci
 - [ ] 50. Climbing Stairs
 - [ ] 51. Frog Jump
@@ -75,6 +79,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 56. Decode Ways
 
 ## Dynamic Programming — Grid / Path
+
 - [ ] 57. Unique Paths
 - [ ] 58. Unique Paths II
 - [ ] 59. Minimum Path Sum
@@ -84,6 +89,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 63. Cherry Pickup / Cherry Pickup II
 
 ## Dynamic Programming — Subsets / Knapsack
+
 - [ ] 64. 0/1 Knapsack
 - [ ] 65. Subset Sum
 - [ ] 66. Partition Equal Subset Sum
@@ -94,6 +100,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 71. Coin Change II
 
 ## Trees
+
 - [ ] 72. Diameter of Binary Tree
 - [ ] 73. Maximum Path Sum
 - [ ] 74. Lowest Common Ancestor
@@ -104,6 +111,7 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 79. Vertical Traversal
 
 ## Graphs
+
 - [ ] 80. BFS/DFS
 - [ ] 81. Number of Islands
 - [ ] 82. Clone Graph
@@ -119,6 +127,6 @@ Each problem is checked off `[x]` once solved and understood, not just submitted
 - [ ] 92. Prim
 
 ---
-**Progress: 0 / 92**
+
 
 ---
